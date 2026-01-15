@@ -1,4 +1,4 @@
-package pro1;
+package ProgramacionMultiproceso.ejemplo1;
 
 public class LanzadorProcesos {
     public void ejecutar(String ruta) {
@@ -13,7 +13,8 @@ public class LanzadorProcesos {
     }
 
     public static void main(String[] args) {
-        String ruta = "C:\\Program Files (x86)\\Steam\\steam.exe";
+
+        String ruta = "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe";
         LanzadorProcesos lp = new LanzadorProcesos();
         lp.ejecutar(ruta);
         System.out.println("Finalizado");
